@@ -1,0 +1,3 @@
+teste@
+email.invalido.com
+nao@valido@teste.com

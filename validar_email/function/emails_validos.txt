@@ -1,0 +1,4 @@
+usuario@dominio.com
+exemplo123@gmail.com
+contato@empresa.org
+fulano.silva@hotmail.com
